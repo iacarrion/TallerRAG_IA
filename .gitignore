@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+storage/qdrant/
+*.pyc
+*.pyc
+.env
+data/raw/
